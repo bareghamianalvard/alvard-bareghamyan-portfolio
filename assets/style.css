@@ -311,7 +311,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .p-banner > img { width: min(46%, 520px); height: auto; }
 .p-banner.img-promo b { font-size: clamp(64px, 10vw, 140px); }
 .p-sec { border-top: 0; padding-bottom: 40px; }
-.p-did { grid-template-columns: repeat(4, 1fr); }
+.p-did { grid-template-columns: repeat(5, 1fr); }
 .p-did .n { color: var(--green-ink); }
 .is-cms .p-did .n { color: var(--orange); }
 .p-also { margin-top: 28px; color: var(--muted); }
