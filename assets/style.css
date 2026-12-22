@@ -178,6 +178,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* Services */
 .svc-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
 .svc-col h3 { display: flex; align-items: center; gap: 12px; font-family: var(--display); font-weight: 400; font-size: 26px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+.svc-ux { grid-column: 1 / -1; }
+.svc-ux .svc-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; }
+.svc-ux .dot { background: var(--ink); box-shadow: 0 0 0 4px var(--line); }
+.svc-ux .svc-list .n { color: var(--ink); }
+@media (max-width:1024px){ .svc-ux .svc-list { grid-template-columns: 1fr; } }
 .svc-game .dot { background: var(--orange); box-shadow: 0 0 0 4px var(--orange-soft); }
 .svc-list { list-style: none; }
 .svc-list li { display: grid; grid-template-columns: 52px 1fr; gap: 12px; padding: 24px 0; border-bottom: 1px solid var(--line); }
