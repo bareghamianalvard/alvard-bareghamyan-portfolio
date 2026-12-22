@@ -313,6 +313,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .p-sec { border-top: 0; padding-bottom: 40px; }
 .p-did { grid-template-columns: repeat(5, 1fr); }
 .p-did .n { color: var(--green-ink); }
+@media (min-width: 1025px) { .is-cms .p-did { grid-template-columns: repeat(4, 1fr); } }
 .is-cms .p-did .n { color: var(--orange); }
 .p-also { margin-top: 28px; color: var(--muted); }
 .sec-note { max-width: 420px; color: var(--muted); line-height: 1.6; font-size: 15px; }
